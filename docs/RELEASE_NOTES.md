@@ -1,4 +1,9 @@
-# Foxcron Desktop 1.27.27 — central de operações
+# Foxcron Desktop 1.27.28 — editor de macros
+
+- **Macros.** Lista compacta, edição ao lado em janelas largas e tela de edição dedicada em janelas estreitas.
+- **Agent 1.0.18.** O Win+V recupera a imagem PNG de texto rico RTF e mantém uma cópia local quando recebe os bytes.
+
+## Foxcron Desktop 1.27.27 — central de operações
 
 - A Visão geral mostra rotinas, pendências e progresso, com cancelamento disponível ao navegar.
 - O menu lateral pode ser recolhido. O Foxcron lembra o tema e o estado do menu ao reabrir.
