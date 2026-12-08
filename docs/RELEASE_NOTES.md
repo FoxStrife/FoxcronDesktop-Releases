@@ -1,4 +1,11 @@
-# Foxcron Desktop 1.27.30 — organização de Ferramentas
+# Foxcron Desktop 1.27.31 — preferências da área de trabalho
+
+- **Área de trabalho.** O Foxcron lembra o tamanho da janela, a maximização e a última aba de Ferramentas.
+- **Ferramentas.** Controles de ativação mais claros, armazenamento em MiB e ações de atualização do Agent conforme o estado.
+- **Macros.** Copie o gatilho da linha selecionada. O editor pede uma decisão antes de sair com alterações pendentes.
+- **Agent 1.0.21.** A janela Win+V mantém a altura da lista e lembra a seleção por filtro. A bandeja atualiza o ícone separadamente da notificação e repete o envio quando o Windows retorna falha.
+
+## Foxcron Desktop 1.27.30 — organização de Ferramentas
 
 - **Ferramentas.** Abas Macros, Clipboard, Captura e Agent.
 - **Macros.** Busca enquanto digita, destaque da seleção e confirmação de gravação no editor.
