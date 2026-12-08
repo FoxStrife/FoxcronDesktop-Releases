@@ -1,4 +1,11 @@
-# Foxcron Desktop 1.27.29 — correção em Ferramentas
+# Foxcron Desktop 1.27.30 — organização de Ferramentas
+
+- **Ferramentas.** Abas Macros, Clipboard, Captura e Agent.
+- **Macros.** Busca enquanto digita, destaque da seleção e confirmação de gravação no editor.
+- **Agent 1.0.20.** O Win+V mostra miniaturas junto do texto e indica se a imagem está salva no histórico ou vinculada à origem.
+- **Checkout.** Ao abrir o Desktop habilitado, a troca de perfil encerra o outro Agent antes de iniciar o correspondente.
+
+## Foxcron Desktop 1.27.29 — correção em Ferramentas
 
 - Corrigido o layout da lista e do editor de macros em Ferramentas.
 - Removida a lista manual de aplicativos excluídos. A proteção automática de janelas sensíveis e das rotinas permanece ativa.
