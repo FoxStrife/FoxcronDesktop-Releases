@@ -1,4 +1,78 @@
-# Foxcron Desktop 1.27.15 — novo visual da janela de atualização
+# Foxcron Desktop 1.27.27 — central de operações
+
+- A Visão geral mostra rotinas, pendências e progresso, com cancelamento disponível ao navegar.
+- O menu lateral pode ser recolhido. O Foxcron lembra o tema e o estado do menu ao reabrir.
+- Integrações reúne telas separadas para configurar AWS e Precify.
+
+## Foxcron Desktop 1.27.26 — atualização conjunta
+
+- Depois de atualizar e reabrir o Desktop, o Foxcron atualiza também o Agent já instalado se houver uma versão mais nova. Se o Agent estiver em dia, a atualização do Desktop termina normalmente.
+
+## Foxcron Desktop 1.27.25 — inicialização do Agent e clipboard misto
+
+- **Ao abrir o Desktop.** O Agent inicia se estava habilitado. O estado desabilitado é respeitado. A conferência dos cadastros locais pode ocorrer com o Agent desligado.
+- **Agent 1.0.15.** O Win+V mantém texto e imagem no mesmo item. O editor de captura abre mais rápido e pode fechar com Esc antes do primeiro clique.
+
+## Foxcron Desktop 1.27.24 — visual da janela O que mudou?
+
+- A janela **O que mudou?** agora usa a marca, as cores e os botões do Foxcron e acompanha o tema claro ou escuro.
+
+## Foxcron Desktop 1.27.23 — O que mudou
+
+- Depois de atualizar, veja as novidades do Desktop ou do Agent em abas separadas.
+- As notas também ficam em **Operador → O que mudou**. Se você pulou versões, aparecem as notas do intervalo instalado.
+
+## Foxcron Desktop 1.27.22 — proteção das rotinas na administração do Agent
+
+- Durante uma rotina, a Administração sinaliza a proteção temporária e libera os botões quando ela termina.
+- **Recuperar pausa de proteção** aparece quando há uma proteção pendente que precisa de recuperação.
+
+## Foxcron Desktop 1.27.21 — canais de atualização independentes
+
+- **Desktop.** Busca a atualização obrigatória durante a abertura da janela.
+- **Agent 1.0.10.** Busca atualizações próprias, avisa na bandeja e mantém um indicador no ícone até a atualização. O editor de captura lembra a última cor escolhida.
+- **Instalação.** Reutiliza dependências quando os requisitos e o Python base conferem. Usa o Chromium existente quando ele está disponível.
+
+## Foxcron Desktop 1.27.20 — atalhos da captura de tela
+
+- **Print Screen.** A captura deixa de depender da espera de soltura dos atalhos do histórico e de macros.
+- **Esc.** Cancela a captura durante o arraste e após a seleção.
+- **Atualização do Agent.** Depois de atualizar o Desktop, use **Atualizar módulo** na Administração para instalar o Agent 1.0.9.
+
+## Foxcron Desktop 1.27.19 — captura de tela e ferramentas durante rotinas
+
+- **Print Screen.** O Agent reconhece o atalho mesmo quando o Windows entrega apenas a soltura da tecla.
+- **Esc.** Fecha o editor de captura.
+- **Durante AWS e Precify.** A captura de tela, o histórico do clipboard e as macros continuam disponíveis. Os processos das rotinas ficam protegidos contra expansão de macros, colagem pelo Agent e registro automático do clipboard.
+- **Atualização do Agent.** Depois de atualizar o Desktop, use **Atualizar módulo** na Administração para instalar o Agent 1.0.8.
+
+## Foxcron Desktop 1.27.18 — histórico de capturas e acesso pela bandeja
+
+27/11/2026
+
+- **Histórico de capturas.** A imagem copiada pelo editor aparece no Win+V quando **Capturar Clipboard** está ativo.
+- **Anotações.** A seta tem ponta contínua. A seta e o retângulo ficaram mais finos. O seletor muda a cor das próximas setas, retângulos e textos. A tarja permanece preta e opaca.
+- **Bandeja.** **Administrar** abre a tela de Ferramentas. O menu identifica as pausas de clipboard e macros.
+- **Cabeçalho.** Ao lado da logo, o selo **Demo** aparece somente em demonstração.
+- **Atualização do Agent.** Depois de atualizar o Desktop, use **Atualizar módulo** na Administração para instalar o Agent 1.0.7.
+
+## Foxcron Desktop 1.27.17 — atalhos e cópia da captura de tela
+
+27/11/2026
+
+- **Captura de tela.** Os ícones circulares ficam separados, a região externa ao recorte escurece levemente e o editor monta as ferramentas após a seleção. A cópia envia PNG e bitmap nativo do Windows.
+- **Preferências do Agent.** Clique no campo de atalho e pressione a combinação, ou selecione **Usar Print Screen**. A opção **Captura de tela** desativa a função e mantém o atalho salvo. As opções de clipboard e macros agora se chamam **Capturar Clipboard** e **Gerir Macros**.
+- **Atualização do Agent.** Após atualizar o Desktop, use **Atualizar módulo** na Administração para passar do Agent 1.0.5 para o 1.0.6.
+
+## Foxcron Desktop 1.27.16 — captura de tela no Foxcron Agent
+
+27/11/2026
+
+- **Captura de tela.** O Agent 1.0.5 abre um editor pré-compilado sob demanda. Arraste para recortar, ajuste pelos cantos e use os ícones de seta, retângulo, texto ou tarja opaca na barra que acompanha a seleção. O recorte pode atravessar monitores. O editor fecha depois que a imagem for copiada ou salva em PNG.
+- **Atalho configurável.** Abra por **Capturar tela** no menu do Agent ao lado do relógio ou configure o atalho em **Administração → Preferências**.
+- **Atualização do Agent.** Após atualizar o Desktop, use **Atualizar módulo** na Administração para passar do Agent 1.0.4 para o 1.0.5.
+
+## Foxcron Desktop 1.27.15 — novo visual da janela de atualização
 
 27/11/2026
 

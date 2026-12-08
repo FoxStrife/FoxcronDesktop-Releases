@@ -1,6 +1,6 @@
 # Foxcron Agent — macros e histórico de clipboard
 
-Foxcron Agent 1.0.4 é o componente opcional incluído no Foxcron Desktop 1.27.11.
+Foxcron Agent 1.0.7 é o componente opcional incluído no Foxcron Desktop 1.27.18.
 Disponível para Windows 10/11 x64, com instalação e ativação separadas.
 
 ## Instalar e habilitar
@@ -9,9 +9,10 @@ Disponível para Windows 10/11 x64, com instalação e ativação separadas.
 2. Abra essa administração e clique em Instalar módulo. O componente possui runtime próprio;
 a instalação pode baixar as dependências fixadas e não habilita captura/expansão automaticamente.
 3. Habilite o módulo e ative somente as funções desejadas em Preferências:
-Capturar histórico, Expandir macros e, opcionalmente, Iniciar com o Windows.
+**Capturar Clipboard**, **Gerir Macros**, **Captura de tela** e **Iniciar com o Windows**.
 4. O ícone original do Foxcron aparece na bandeja ao lado do relógio, com a identificação
 Foxcron Agent. O Windows pode colocá-lo nos ícones ocultos; abra a seta da bandeja.
+Use **Administrar** no menu da bandeja para abrir a tela de Ferramentas do Desktop.
 
 Não é necessário instalar o Agent para executar AWS ou Precify. Quem não o habilitar
 continua usando o Foxcron normalmente. Instalações antigas do Desktop sem esta
@@ -53,6 +54,41 @@ Se Raycast, histórico do Windows ou outro programa usar o mesmo atalho, ajuste 
 nas configurações desse programa. O Foxcron não altera nem desinstala o Raycast e não
 muda silenciosamente as preferências do Windows.
 
+## Captura de tela
+
+No ícone do Foxcron Agent ao lado do relógio do Windows, escolha **Capturar tela**. Para
+abrir pelo teclado, clique no campo **Atalho de captura** em **Administração → Preferências**
+e pressione Ctrl+Alt+Shift com uma letra ou com F1 a F12. Para usar a tecla Print,
+escolha **Usar Print Screen** e salve. Se a tecla já estiver em uso no Flameshot ou na
+Ferramenta de Captura, libere o atalho nesse aplicativo ou no Windows.
+Desative **Captura de tela** para suspender o atalho e retirar a ação da bandeja.
+A combinação salva volta a funcionar ao reativar.
+
+Arraste para selecionar a região. A área ao redor fica levemente escurecida. As alças nos
+quatro cantos permitem ajustar o recorte, e a etiqueta mostra as dimensões em pixels.
+Os ícones circulares têm espaço transparente entre eles e ficam abaixo da seleção
+quando há espaço. Passe o mouse sobre um ícone para ver sua função. Com dois monitores,
+o recorte pode atravessar as telas e a barra acompanha o monitor que contém a maior parte
+da região selecionada.
+Use o botão de cor para escolher a cor das próximas setas, retângulos e textos. Cada
+anotação mantém a cor usada ao desenhá-la. A tarja continua preta e opaca.
+Ctrl+Z desfaz a última anotação. **Copiar** (Ctrl+C) coloca a imagem editada na área de
+transferência em PNG e no formato de bitmap do Windows. **Salvar** (Ctrl+S) grava a imagem
+como PNG no local escolhido. Esc fecha
+sem exportar. O editor fecha após copiar ou salvar com sucesso. A tarja é aplicada aos pixels da imagem final.
+
+O editor abre sob demanda, inclusive durante as rotinas do Desktop.
+No **Win+V**, use **Capturas do Foxcron** para encontrar as imagens do editor.
+Selecione uma miniatura para copiar a captura ou salvar o PNG original.
+
+No editor, arraste com o **marca-texto** para destacar uma área, clique com **Passo
+numerado** para inserir círculos em sequência e alterne a **Espessura** da seta
+e do retângulo entre 2, 4 e 7 px.
+
+Cole a captura com Ctrl+V em um aplicativo que aceite imagens. Se **Capturar Clipboard**
+estiver ativo, **Copiar** também adiciona a imagem editada ao histórico aberto pelo Win+V
+do Agent, respeitando os limites do histórico. O histórico recebe somente o recorte final.
+
 ## Privacidade, retenção e proteção das rotinas
 
 Os dados ficam separados em %LOCALAPPDATA%/FoxcronTools/data, em SQLite próprio,
@@ -67,19 +103,30 @@ você deseja manter. Origem desconhecida é recusada; detecção de campos sens�
 parcial e não garante identificar todas as senhas ou controles próprios de aplicativos.
 Exportar macros para JSON produz texto legível por solicitação expressa do operador.
 
-Antes de AWS/Precify, o host confirma a proteção da árvore de processos e a pausa da
-expansão/injeção. A captura em outros aplicativos continua conforme preferências;
-as janelas da rotina ficam excluídas. Se o Agent habilitado não confirmar a pausa, a
-rotina não inicia login. Cancelamento/encerramento mantêm o fluxo seguro. Após falha,
-recuperação de pausa exige confirmar que automações e janelas de autenticação terminaram;
-a pausa não é liberada apenas por timeout.
+Antes de AWS/Precify, o host confirma a proteção da árvore de processos. As janelas
+da rotina ficam excluídas da expansão de macros, da colagem pelo Agent e do histórico
+automático do clipboard. Em outros aplicativos, as ferramentas seguem disponíveis
+conforme as preferências. Se o Agent habilitado não confirmar a proteção, a rotina
+não inicia login. A recuperação após falha exige confirmar que as automações e
+janelas de autenticação terminaram.
 
 ## Atualizar, desativar e remover
 
-O Desktop entrega o pacote opcional e seu SHA-256. Quando o Agent está instalado e o
-pacote local contém uma versão mais nova, válida e compatível, o Desktop mostra a
-versão disponível e a opção **Abrir Ferramentas**. **Operador → Buscar atualização**
-também confere a versão do Agent no pacote local.
+O Desktop entrega um pacote opcional para instalação local. O Agent instalado
+consulta seu próprio canal ao iniciar e periodicamente. Quando encontra uma versão
+nova, avisa na bandeja e muda o ícone enquanto a atualização estiver disponível.
+O Agent também avisa sobre novas versões do Desktop mesmo com o Desktop fechado.
+Clique no aviso ou em **Atualizar Foxcron Agent** no menu da bandeja para abrir
+Ferramentas. O pacote só é baixado ao iniciar a atualização se a versão mais nova
+ainda não estiver no pacote local.
+
+Publicações do Agent usam tags `agent-vX.Y.Z` e o ativo `foxcron-tools.zip`, sem
+marcar a release como a mais recente do Desktop. Publicações do Desktop continuam
+usando tags `vX.Y.Z`. Altere apenas a versão do componente modificado.
+
+Ao confirmar a primeira abertura depois de atualizar o Desktop, o Foxcron também
+atualiza o Agent se ele já estiver instalado e houver uma versão mais nova.
+Se o pacote do Desktop já contém essa versão, ele é reaproveitado.
 
 Na administração, **Atualizar módulo** mostra as etapas de preparação, encerramento
 da versão atual, cópia de segurança dos dados, ativação, verificação do funcionamento
