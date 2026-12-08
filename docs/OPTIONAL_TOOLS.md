@@ -98,7 +98,7 @@ identificadores internos anteriores são mantidos por compatibilidade; o nome p�
 Foxcron Agent. Não copie o banco para outro usuário supondo portabilidade do DPAPI.
 
 Padrões: 500 itens, 7 dias e 250 MiB. Texto por item até 1 MiB; imagem até 32 MiB / 32 megapixels.
-A administração permite mudar limites e aplicativos excluídos. Capture somente o que
+A administração permite mudar os limites do histórico. Capture somente o que
 você deseja manter. Origem desconhecida é recusada; detecção de campos sensíveis é
 parcial e não garante identificar todas as senhas ou controles próprios de aplicativos.
 Exportar macros para JSON produz texto legível por solicitação expressa do operador.

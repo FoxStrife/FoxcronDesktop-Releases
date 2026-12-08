@@ -1,4 +1,9 @@
-# Foxcron Desktop 1.27.28 — editor de macros
+# Foxcron Desktop 1.27.29 — correção em Ferramentas
+
+- Corrigido o layout da lista e do editor de macros em Ferramentas.
+- Removida a lista manual de aplicativos excluídos. A proteção automática de janelas sensíveis e das rotinas permanece ativa.
+
+## Foxcron Desktop 1.27.28 — editor de macros
 
 - **Macros.** Lista compacta, edição ao lado em janelas largas e tela de edição dedicada em janelas estreitas.
 - **Agent 1.0.18.** O Win+V recupera a imagem PNG de texto rico RTF e mantém uma cópia local quando recebe os bytes.
